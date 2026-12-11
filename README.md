@@ -5,7 +5,7 @@ Browse. Play. Done.
 A minimalist local audio player for Android.
 
 <p>
-  <a href="https://github.com/256x/player/releases/latest"><img src="https://img.shields.io/github/v/release/256x/player?label=GitHub%20Release"></a>&nbsp;<img src="https://img.shields.io/badge/Android-8%2B-blue">&nbsp;<img src="https://img.shields.io/badge/license-MIT-lightgrey">
+  <a href="https://github.com/256x/player/releases/latest"><img src="https://img.shields.io/github/v/release/256x/player?label=githubrelease"></a>&nbsp;<img src="https://img.shields.io/badge/android-8%2B-blue">&nbsp;<img src="https://img.shields.io/badge/license-mit-lightgrey">
 </p>
 
 [User Guide](./docs/USER_GUIDE.md)
