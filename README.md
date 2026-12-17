@@ -27,7 +27,7 @@ A minimalist local audio player for Android.
 
 **First launch is slow.** The app reads metadata (title, artist, album) directly from each audio file using `MediaMetadataRetriever`. With a large library this can take a minute or more. Results are cached locally, so subsequent launches are instant.
 
-**Rescan is fast.** Tap **Rescan media** in Settings when you add or remove files. Only new or changed files are re-read — existing tracks are reused from cache.
+**Rescan is fast.** Tap the reload button next to settings (or **Rescan media** in Settings) when you add or remove files. Only new or changed files are re-read — existing tracks are reused from cache.
 
 ## Development
 
