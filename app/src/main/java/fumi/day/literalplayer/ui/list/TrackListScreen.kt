@@ -39,6 +39,7 @@ import androidx.compose.material.icons.filled.Folder
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.RadioButtonUnchecked
+import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Sort
 import androidx.compose.material3.AlertDialog
@@ -207,6 +208,9 @@ fun TrackListScreen(
                                     onClick = { viewModel.setSortAscending(!prefs.sortAscending) }
                                 )
                             }
+                        }
+                        IconButton(onClick = viewModel::rescan, enabled = !isLoading) {
+                            Icon(Icons.Default.Refresh, contentDescription = "Rescan folders")
                         }
                         IconButton(onClick = onNavigateToSettings) {
                             Icon(Icons.Default.Settings, contentDescription = "Settings")

@@ -150,6 +150,8 @@ class TrackListViewModel @Inject constructor(
         }
     }
 
+    fun rescan() { trackRepository.triggerRescan() }
+
     fun setSearch(query: String) { _searchQuery.value = query }
 
     fun selectTab(tab: Int) {
